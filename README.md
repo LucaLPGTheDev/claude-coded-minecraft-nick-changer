@@ -1,0 +1,1 @@
+# claude-coded-minecraft-nick-changer
