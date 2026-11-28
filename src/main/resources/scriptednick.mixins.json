@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.scriptedsmp.nick.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["PlayerMixin", "ServerPlayerMixin", "InfoEntryMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
